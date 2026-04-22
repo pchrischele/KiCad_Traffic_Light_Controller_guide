@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "0f57e86a-7b77-478e-8e34-7682d7cf0a20")
+	(paper "A4")
+	(title_block
+		(title "Traffic Controller")
+		(date "April 18, 2026")
+		(rev "1/1")
+		(company "Computer Engineering Technology")
+		(comment 1 "Chrischele T. Palacios")
+	)
+	(lib_symbols)
+)
